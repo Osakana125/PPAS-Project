@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  ppas:
+    build: .
+    container_name: ppas
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - TZ=Asia/Tokyo

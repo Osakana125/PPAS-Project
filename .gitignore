@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Claude Code local memory
+.claude/
+
+# Data (sessions contain auth tokens; DB may contain PII)
+data/sessions/
+data/ppas.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
